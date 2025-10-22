@@ -6,7 +6,7 @@ async function getquotes(url){
   const response=await fetch(url);
   var data = await response.json();
   console.log(data);
-  head.innerHTML = data.quote;   // ✅ data.quote exists in random quote API
+  head.innerHTML = data.quote; 
   foot.innerHTML = data.author;
 
 
