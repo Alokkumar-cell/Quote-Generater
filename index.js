@@ -8,18 +8,16 @@ async function getquotes(url){
   console.log(data);
   head.innerHTML = data.quote; 
   foot.innerHTML = data.author;
-
-
 }
 getquotes(api_url);
-const tout = document.querySelector(".touch");
+const tout = document.querySelector(".QuoteBtn");
 tout.addEventListener("click",() =>{
   getquotes(api_url);
 })
 function whatsapp(){
   window.open("https://wa.me/?text="+ head.innerHTML + "--by--" + foot.innerHTML,"whatsapp window","width=600,height=300");
 }
-const punch=document.querySelector(".maro");
+const punch=document.querySelector(".WhatsappBtn");
 punch.addEventListener("click",() =>{
   whatsapp();
 })
