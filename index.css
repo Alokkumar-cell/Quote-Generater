@@ -40,3 +40,18 @@ p{
   justify-content: center;
   gap: 150px;
 }
+.QuoteBtn,.WhatsappBtn{
+  padding: 5px 9px;
+  border: 1px solid;
+  border-radius: 4px;
+  font-size: 15px;
+  background: #fff;
+  cursor: pointer;
+  color: #fff;
+}
+.QuoteBtn{
+  background: rgb(122, 69, 206);
+}
+.WhatsappBtn{
+  background: rgb(88, 194, 88);
+}
